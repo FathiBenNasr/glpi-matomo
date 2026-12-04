@@ -12,6 +12,9 @@ Documentation only; the plugin code and version (1.0.6) are unchanged.
 - Matomo 6 compatibility stated in the requirements: the plugin only loads the Tag Manager container and pushes to
   `_mtm`, neither of which Matomo 6.0.0 changes. Note that Matomo 6 now blocks headless-browser traffic by default,
   so the headless screenshot bench no longer shows up in Matomo's stats.
+- Verified against Matomo 6.0.0 in production (4 December 2026): the Tag Manager snippet still pushes
+  `{'mtm.startTime', event: 'mtm.Start'}` to `window._mtm`, container URLs keep the `/js/container_<id>.js` shape,
+  and the container is served and loaded from GLPI pages. No code change needed.
 
 ## [1.0.6] — 2026-10-25
 
